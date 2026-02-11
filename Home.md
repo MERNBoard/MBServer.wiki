@@ -1,4 +1,7 @@
+# 🏠 MBServer Wiki
+
 Bem-vindo à documentação do **MBServer** - Backend da aplicação MERNBoard.
+
 
 ## 📋 Sobre o Projeto
 
@@ -15,7 +18,7 @@ MBServer é a API REST do MERNBoard, um sistema de gerenciamento de tarefas cons
 
 ## 📚 Documentação
 
-- **[Documentação da API](./API_DOC.md)** - Referência completa de todas as rotas
+- **[Documentação da API](./API_DOCUMENTATION.md)** - Referência completa de todas as rotas
 
 ## ⚙️ Configuração
 
