@@ -1,5 +1,3 @@
-# 🏠 MBServer Wiki
-
 Bem-vindo à documentação do **MBServer** - Backend da aplicação MERNBoard.
 
 ## 📋 Sobre o Projeto
