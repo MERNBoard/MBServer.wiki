@@ -1,13 +1,13 @@
-# 🏠 MBServer Wiki
+# MBServer Wiki
 
 Bem-vindo à documentação do **MBServer** - Backend da aplicação MERNBoard.
 
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 MBServer é a API REST do MERNBoard, um sistema de gerenciamento de tarefas construído com a stack MERN (MongoDB, Express, React, Node.js).
 
-## 🚀 Tecnologias
+## Tecnologias
 
 - **Node.js** + **TypeScript**
 - **Express** - Framework web
@@ -20,7 +20,7 @@ MBServer é a API REST do MERNBoard, um sistema de gerenciamento de tarefas cons
 
 - **[Documentação da API](./API)** - Referência completa de todas as rotas
 
-## ⚙️ Configuração
+## Configuração
 
 ### Pré-requisitos
 - Node.js 18+
@@ -77,7 +77,7 @@ src/
 
 A API utiliza JWT (JSON Web Tokens) para autenticação. Tokens são válidos por 7 dias.
 
-## 📝 Recursos
+## Recursos
 
 ### Autenticação
 - Login de usuários
@@ -89,7 +89,7 @@ A API utiliza JWT (JSON Web Tokens) para autenticação. Tokens são válidos po
 - Atualizar tarefas
 - Deletar tarefas
 
-## 🤝 Contribuindo
+## Contribuindo
 
 1. Fork o projeto
 2. Crie uma branch para sua feature (`git checkout -b feature/MinhaFeature`)
@@ -97,11 +97,11 @@ A API utiliza JWT (JSON Web Tokens) para autenticação. Tokens são válidos po
 4. Push para a branch (`git push origin feature/MinhaFeature`)
 5. Abra um Pull Request
 
-## 📄 Licença
+## Licença
 
 Este projeto está sob a licença MIT.
 
-## 👤 Autor
+## Autor
 
 **9erikSantos6**
 - GitHub: [@9erikSantos6](https://github.com/9erikSantos6)
