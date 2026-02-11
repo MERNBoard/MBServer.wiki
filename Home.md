@@ -40,6 +40,9 @@ yarn dev
 
 # Build para produção
 yarn build
+
+# Iniciar em produção
+yarn start
 ```
 
 ### Variáveis de Ambiente
@@ -53,8 +56,9 @@ BCRYPT_SALT_ROUNDS=10
 
 ## 🛠️ Scripts Disponíveis
 
-- `yarn dev` - Inicia servidor em modo desenvolvimento
-- `yarn build` - Compila o projeto
+- `yarn dev` - Inicia servidor em modo desenvolvimento (tsx watch)
+- `yarn build` - Compila o projeto para produção (tsup com minificação)
+- `yarn start` - Inicia servidor em produção (requer build)
 - `yarn lint` - Verifica código com Biome
 - `yarn format` - Formata código com Biome
 - `yarn typecheck` - Verifica tipos TypeScript
