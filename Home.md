@@ -18,7 +18,7 @@ MBServer é a API REST do MERNBoard, um sistema de gerenciamento de tarefas cons
 
 ## 📚 Documentação
 
-- **[Documentação da API](./DOCUMENTAÇÃO DA API)** - Referência completa de todas as rotas
+- **[Documentação da API](./API)** - Referência completa de todas as rotas
 
 ## ⚙️ Configuração
 
