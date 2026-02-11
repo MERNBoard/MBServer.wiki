@@ -1,1 +1,105 @@
-Welcome to the MBServer wiki!
+Bem-vindo à documentação do **MBServer** - Backend da aplicação MERNBoard.
+
+## 📋 Sobre o Projeto
+
+MBServer é a API REST do MERNBoard, um sistema de gerenciamento de tarefas construído com a stack MERN (MongoDB, Express, React, Node.js).
+
+## 🚀 Tecnologias
+
+- **Node.js** + **TypeScript**
+- **Express** - Framework web
+- **MongoDB** + **Mongoose** - Banco de dados
+- **JWT** - Autenticação
+- **Zod** - Validação de schemas
+- **Bcrypt** - Criptografia de senhas
+
+## 📚 Documentação
+
+- **[Documentação da API](./API_DOCUMENTATION.md)** - Referência completa de todas as rotas
+
+## ⚙️ Configuração
+
+### Pré-requisitos
+- Node.js 18+
+- MongoDB
+
+### Instalação
+
+```bash
+# Instalar dependências
+yarn install
+
+# Configurar variáveis de ambiente
+cp .env.example .env
+
+# Executar em desenvolvimento
+yarn dev
+
+# Build para produção
+yarn build
+```
+
+### Variáveis de Ambiente
+
+```env
+PORT=3000
+MONGO_URI=mongodb://localhost:27017/mbserver
+JWT_ACCESS_SECRET=seu_secret_aqui
+BCRYPT_SALT_ROUNDS=10
+```
+
+## 🛠️ Scripts Disponíveis
+
+- `yarn dev` - Inicia servidor em modo desenvolvimento
+- `yarn build` - Compila o projeto
+- `yarn lint` - Verifica código com Biome
+- `yarn format` - Formata código com Biome
+- `yarn typecheck` - Verifica tipos TypeScript
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── config/          # Configurações (DB, env)
+├── controllers/     # Controladores das rotas
+├── middlewares/     # Middlewares (autenticação)
+├── models/          # Modelos do MongoDB
+├── schemas/         # Schemas de validação (Zod)
+├── services/        # Lógica de negócio
+├── types/           # Tipos e interfaces TypeScript
+└── server.ts        # Ponto de entrada
+```
+
+## 🔐 Autenticação
+
+A API utiliza JWT (JSON Web Tokens) para autenticação. Tokens são válidos por 7 dias.
+
+## 📝 Recursos
+
+### Autenticação
+- Login de usuários
+- Registro de novos usuários
+
+### Tarefas
+- Criar tarefas
+- Listar tarefas do usuário
+- Atualizar tarefas
+- Deletar tarefas
+
+## 🤝 Contribuindo
+
+1. Fork o projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/MinhaFeature`)
+3. Commit suas mudanças (`git commit -m 'Adiciona MinhaFeature'`)
+4. Push para a branch (`git push origin feature/MinhaFeature`)
+5. Abra um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
+
+## 👤 Autor
+
+**9erikSantos6**
+- GitHub: [@9erikSantos6](https://github.com/9erikSantos6)
+- Email: 9xerix6@gmail.com
