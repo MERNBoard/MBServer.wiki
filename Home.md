@@ -24,13 +24,17 @@ MBServer é a API REST do MERNBoard, um sistema de gerenciamento de tarefas cons
 
 ### Pré-requisitos
 - Node.js 18+
-- MongoDB
+- MongoDB 4.4+ (rodando localmente para DEV/TEST)
 
 ### Instalação
 
 ```bash
 # Instalar dependências
 yarn install
+
+# Iniciar MongoDB localmente (necessário para DEV/TEST)
+mongod
+# Ou com Docker: docker run -d -p 27017:27017 --name mongodb mongo:latest
 
 # Configurar variáveis de ambiente
 cp .env.example .env
@@ -48,11 +52,14 @@ yarn start
 ### Variáveis de Ambiente
 
 ```env
+NODE_ENV=DEVELOPMENT
 PORT=3000
-MONGO_URI=mongodb://localhost:27017/mbserver
+MONGO_CONNECTION_STRING=mongodb://localhost:27017/mbserver
 JWT_ACCESS_SECRET=seu_secret_aqui
 BCRYPT_SALT_ROUNDS=10
 ```
+
+**Nota:** Em modo PRODUCTION, a variável `MONGO_CONNECTION_STRING` é obrigatória e deve apontar para seu cluster MongoDB.
 
 ## 🛠️ Scripts Disponíveis
 
